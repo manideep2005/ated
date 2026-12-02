@@ -48,9 +48,9 @@ export function Programme() {
                 </p>
 
                 <ul className="mt-6 flex-1 divide-y divide-line/80 border-t border-line/80">
-                  {day.sessions.map((session) => (
+                  {day.sessions.map((session, index) => (
                     <li
-                      key={`${day.day}-${session.title}`}
+                      key={`${day.day}-${session.title}-${session.track ?? index}`}
                       className="flex gap-3 py-3"
                     >
                       <span className="w-[4.6rem] shrink-0 pt-px text-[0.6rem] font-semibold uppercase tracking-[0.12em] text-muted">
