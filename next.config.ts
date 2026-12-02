@@ -5,6 +5,7 @@ import type { NextConfig } from "next";
 const projectRoot = dirname(fileURLToPath(import.meta.url));
 
 const nextConfig: NextConfig = {
+  output: "standalone",
   reactStrictMode: true,
   turbopack: { root: projectRoot },
   images: {
