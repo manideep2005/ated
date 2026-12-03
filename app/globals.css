@@ -69,9 +69,20 @@
       scroll-behavior: auto;
     }
 
-    /* The opening signature is decorative: never show it. */
+    /* The opening signature keeps its plate but loses the writing motion. */
     .site-intro {
-      display: none;
+      animation-delay: 0.7s !important;
+      animation-duration: 0.35s !important;
+    }
+
+    .site-intro__char,
+    .site-intro__rule,
+    .site-intro__track::after,
+    .site-intro__fade {
+      clip-path: none !important;
+      transform: none !important;
+      opacity: 1 !important;
+      animation: none !important;
     }
 
     *,
@@ -204,14 +215,14 @@
       #f6faff 46%,
       #e8f1fd 100%
     );
-    animation: ated-intro-out 0.55s cubic-bezier(0.4, 0, 0.2, 1) 1.9s forwards;
+    animation: ated-intro-out 0.6s cubic-bezier(0.4, 0, 0.2, 1) 2.25s forwards;
   }
 
   .site-intro__mark {
     display: inline-flex;
     font-family: var(--font-script);
     font-weight: 700;
-    font-size: clamp(3.4rem, 10vw, 5rem);
+    font-size: clamp(3.6rem, 11vw, 5.4rem);
     line-height: 1;
     letter-spacing: 0.01em;
     color: var(--color-navy);
@@ -220,7 +231,7 @@
   /* Each glyph is uncovered left to right, like a pen moving across paper. */
   .site-intro__char {
     display: inline-block;
-    animation: ated-write 0.46s cubic-bezier(0.48, 0.06, 0.4, 1) both;
+    animation: ated-write 0.5s cubic-bezier(0.48, 0.06, 0.4, 1) both;
   }
 
   .site-intro__rule {
@@ -230,7 +241,7 @@
     background: var(--color-cyan);
     transform: scaleX(0);
     transform-origin: left;
-    animation: ated-intro-draw 0.6s cubic-bezier(0.4, 0, 0.2, 1) 1.05s forwards;
+    animation: ated-intro-draw 0.6s cubic-bezier(0.4, 0, 0.2, 1) 1.2s forwards;
   }
 
   .site-intro__track {
@@ -249,7 +260,7 @@
     background: var(--color-navy);
     transform: scaleX(0);
     transform-origin: left;
-    animation: ated-intro-draw 1.5s cubic-bezier(0.35, 0, 0.25, 1) 0.25s forwards;
+    animation: ated-intro-draw 1.6s cubic-bezier(0.35, 0, 0.25, 1) 0.3s forwards;
   }
 
   .site-intro__fade {
