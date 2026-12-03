@@ -59,9 +59,6 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${manrope.variable} ${inter.variable}`}>
       <body className="bg-white text-body antialiased">
-        <noscript>
-          <style>{`[style*="opacity: 0"]{opacity:1!important;transform:none!important}`}</style>
-        </noscript>
         <ScrollProgress />
         <DatelineBar />
         <a

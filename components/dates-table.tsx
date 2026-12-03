@@ -53,7 +53,7 @@ export function DatesTable({ compact = false, className }: DatesTableProps) {
           {rows.map((milestone, index) => (
             <tr
               key={milestone.key}
-              className="border-b border-line/70 last:border-0"
+              className="border-b border-line/70 transition-colors duration-200 last:border-0 hover:bg-mist/50"
             >
               <td className="py-4 pr-3 align-top font-display text-[0.62rem] font-bold tabular-nums text-cyan">
                 {String(index + 1).padStart(2, "0")}

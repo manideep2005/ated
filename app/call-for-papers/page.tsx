@@ -109,7 +109,7 @@ export default function CallForPapersPage() {
                 </p>
               </div>
 
-              <Reveal y={18}>
+              <Reveal y={18} className="lg:sticky lg:top-24 lg:self-start">
                 <div className="border border-line bg-mist/50 p-6 sm:p-7">
                   <div className="flex items-center gap-3 border-b border-line pb-4">
                     <FileText className="size-4 text-royal" strokeWidth={1.75} />
@@ -145,6 +145,18 @@ export default function CallForPapersPage() {
                       </dd>
                     </div>
                   </dl>
+                  <a
+                    href={site.links.submit}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group mt-5 flex min-h-11 w-full items-center justify-center gap-2 rounded-[3px] bg-navy px-4 py-2.5 text-[0.8rem] font-semibold text-white transition-all duration-300 hover:-translate-y-px hover:bg-navy-soft"
+                  >
+                    Submit your paper
+                    <ArrowUpRight
+                      className="size-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                      strokeWidth={1.75}
+                    />
+                  </a>
                 </div>
               </Reveal>
             </div>

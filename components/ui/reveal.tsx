@@ -18,18 +18,23 @@ export function Reveal({
   children,
   className,
   delay = 0,
-  y = 26,
+  y = 14,
   once = true,
 }: RevealProps) {
   const reduceMotion = useReducedMotion();
 
+  /**
+   * Content is never hidden: the block always renders at full opacity and only
+   * eases the last few pixels into place. Printouts, screenshots and browsers
+   * that never fire the observer show the finished layout.
+   */
   const motionProps: HTMLMotionProps<"div"> = reduceMotion
-    ? { initial: false, animate: { opacity: 1, y: 0 } }
+    ? { initial: false }
     : {
-        initial: { opacity: 0, y },
+        initial: { opacity: 1, y },
         whileInView: { opacity: 1, y: 0 },
-        viewport: { once, margin: "-70px" },
-        transition: { duration: 0.75, delay, ease: easing },
+        viewport: { once, margin: "-60px" },
+        transition: { duration: 0.6, delay, ease: easing },
       };
 
   return (
