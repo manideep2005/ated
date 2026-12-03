@@ -7,53 +7,38 @@ import { ButtonLink } from "@/components/ui/button-link";
 
 function HeroCollage() {
   return (
-    <div className="relative mx-auto w-full max-w-[33rem] lg:max-w-[37rem]">
+    <div className="relative mx-auto w-full max-w-[33rem] lg:max-w-[36rem]">
       {/* Soft backdrop wash + geometry */}
       <div
         aria-hidden="true"
-        className="absolute -inset-x-10 -top-14 bottom-0 -z-10 bg-[radial-gradient(ellipse_at_62%_26%,#e7f2f7_0%,transparent_64%)]"
+        className="absolute -inset-x-8 -top-12 bottom-0 -z-10 bg-[radial-gradient(ellipse_at_62%_28%,#e7f2f7_0%,transparent_64%)]"
       />
       <div
         aria-hidden="true"
-        className="dot-grid absolute -right-3 -top-5 h-20 w-20 opacity-40 sm:h-24 sm:w-24"
+        className="dot-grid absolute -right-2 -top-4 h-20 w-20 opacity-45 sm:h-24 sm:w-24"
       />
       <svg
         aria-hidden="true"
         viewBox="0 0 200 200"
-        className="absolute -left-10 bottom-[20%] hidden h-28 w-28 text-cyan/40 lg:block"
+        className="absolute -left-10 bottom-[16%] hidden h-28 w-28 text-cyan/40 lg:block"
         fill="none"
       >
         <circle cx="100" cy="100" r="88" stroke="currentColor" strokeWidth="1" strokeDasharray="2 7" />
         <circle cx="100" cy="100" r="58" stroke="currentColor" strokeWidth="1" opacity="0.5" />
       </svg>
 
-      <div className="relative aspect-[10/10.8] w-full">
-        {/* Background photograph panel — the campus behind the framed shots */}
+      <div className="relative aspect-[10/9.6] w-full">
+        {/* Offset cyan echo of the organic mask */}
         <div
           aria-hidden="true"
-          className="absolute -inset-x-6 -bottom-8 -top-6 overflow-hidden rounded-[3rem] border border-line/70"
-        >
-          <Image
-            src="/images/vitap/main-gate.jpg"
-            alt=""
-            fill
-            sizes="(max-width: 1024px) 100vw, 46vw"
-            className="scale-110 object-cover opacity-[0.22] blur-[1px] saturate-[0.85]"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-white/75 via-white/55 to-white/85" />
-        </div>
-
-        {/* Offset cyan echo behind the main frame */}
-        <div
-          aria-hidden="true"
-          className="absolute left-[8%] right-0 top-[3%] h-[60%] translate-x-3 translate-y-4 bg-cyan/25"
-          style={{ borderRadius: "2.5rem 8rem 2.5rem 8rem" }}
+          className="absolute left-[9%] right-[1%] top-[3%] h-[68%] translate-x-3 translate-y-3 bg-cyan/25"
+          style={{ borderRadius: "58% 42% 38% 62% / 46% 58% 42% 54%" }}
         />
 
-        {/* Primary photograph — a leaf frame: alternating tight and sweeping corners */}
+        {/* Primary photograph — asymmetric organic mask */}
         <figure
-          className="absolute left-[4%] right-0 top-0 h-[61%] overflow-hidden bg-mist shadow-[0_34px_80px_-46px_rgba(16,42,67,0.6)]"
-          style={{ borderRadius: "2.5rem 8rem 2.5rem 8rem" }}
+          className="absolute left-[7%] right-0 top-0 h-[70%] overflow-hidden bg-mist shadow-[0_30px_70px_-42px_rgba(16,42,67,0.6)]"
+          style={{ borderRadius: "58% 42% 38% 62% / 46% 58% 42% 54%" }}
         >
           <Image
             src="/images/vitap/campus-aerial.jpg"
@@ -63,56 +48,33 @@ function HeroCollage() {
             sizes="(max-width: 1024px) 92vw, 42vw"
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-navy/12 via-transparent to-navy/12" />
+          <div className="absolute inset-0 bg-gradient-to-b from-navy/20 via-transparent to-navy/10" />
         </figure>
 
-        {/* Campus at dusk — a tall arch, angled off the grid */}
-        <div className="absolute bottom-[1%] left-0 w-[34%] -rotate-[4deg] overflow-hidden rounded-t-[999px] rounded-b-[1.1rem] bg-white p-[8px] shadow-[0_28px_64px_-32px_rgba(16,42,67,0.65)]">
-          <div className="overflow-hidden rounded-t-[999px] rounded-b-[0.6rem] bg-mist">
-            <div className="relative aspect-[3/4.55] w-full">
-              <Image
-                src="/images/vitap/ab1.jpg"
-                alt="VIT-AP University campus buildings under a sunset sky"
-                fill
-                sizes="(max-width: 1024px) 32vw, 15vw"
-                className="object-cover"
-              />
-            </div>
+        {/* Overlapping arched portrait crop */}
+        <div className="absolute bottom-[2%] left-0 w-[42%] overflow-hidden rounded-t-[999px] rounded-b-[10px] bg-white p-[7px] shadow-[0_26px_60px_-34px_rgba(16,42,67,0.65)]">
+          <div className="relative aspect-[3/4.2] w-full overflow-hidden rounded-t-[999px] rounded-b-[4px] bg-mist">
+            <Image
+              src="/images/vitap/ab1.jpg"
+              alt="VIT-AP University campus buildings under a sunset sky"
+              fill
+              sizes="(max-width: 1024px) 38vw, 17vw"
+              className="object-cover"
+            />
           </div>
         </div>
 
-        {/* Entrance sign — an upright ellipse, which follows the tower instead of cropping it */}
-        <figure className="absolute bottom-[2%] right-[1%] w-[42%] overflow-hidden rounded-full bg-white p-[8px] shadow-[0_26px_56px_-30px_rgba(16,42,67,0.65)]">
-          <div className="overflow-hidden rounded-full bg-mist">
-            <div className="relative aspect-[3/4.1] w-full">
-              <Image
-                src="/images/vitap/sign-tower.jpg"
-                alt="The VIT-AP University entrance sign at the campus gate"
-                fill
-                sizes="(max-width: 1024px) 36vw, 17vw"
-                className="object-cover object-[50%_42%]"
-              />
-            </div>
-          </div>
+        {/* Architectural cutout — one rounded corner, not a circle */}
+        <figure className="absolute bottom-0 right-[1%] aspect-[1/1.08] w-[33%] overflow-hidden rounded-tl-[38%] border-[6px] border-white bg-mist shadow-[0_24px_50px_-28px_rgba(16,42,67,0.6)]">
+          <Image
+            src="/images/vitap/sign-tower.jpg"
+            alt="The VIT-AP University entrance sign at the campus gate"
+            fill
+            sizes="(max-width: 1024px) 32vw, 13vw"
+            className="object-cover object-[50%_45%]"
+          />
         </figure>
 
-        {/* Thin dashed ring, an ornamental accent behind the lower frames */}
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 200 200"
-          fill="none"
-          className="pointer-events-none absolute bottom-[-6%] left-[32%] h-[26%] w-[26%] text-navy/20"
-        >
-          <circle cx="100" cy="100" r="96" stroke="currentColor" strokeWidth="1.2" strokeDasharray="1 9" />
-        </svg>
-
-        {/* Floating fact chip */}
-        <div className="absolute bottom-[24%] right-[7%] flex items-center gap-2 border border-line bg-white/95 px-3 py-2 shadow-[0_18px_40px_-26px_rgba(16,42,67,0.55)] backdrop-blur-sm">
-          <span className="size-1.5 rounded-full bg-cyan" />
-          <span className="font-display text-[0.6rem] font-bold uppercase tracking-[0.16em] text-navy">
-            Amaravati · India
-          </span>
-        </div>
       </div>
     </div>
   );
