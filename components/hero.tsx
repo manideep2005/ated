@@ -41,8 +41,8 @@ function HeroCollage() {
           style={{ borderRadius: "58% 42% 38% 62% / 46% 58% 42% 54%" }}
         >
           <Image
-            src="/images/vitap/central-block.jpg"
-            alt="The VIT-AP University academic block at dusk, Amaravati"
+            src="/images/vitap/campus-aerial.jpg"
+            alt="Aerial view of the VIT-AP University academic block, central lawn and flag mast, Amaravati"
             fill
             priority
             sizes="(max-width: 1024px) 92vw, 42vw"
@@ -67,11 +67,11 @@ function HeroCollage() {
         {/* Architectural cutout — one rounded corner, not a circle */}
         <figure className="absolute bottom-0 right-[1%] aspect-[1/1.08] w-[33%] overflow-hidden rounded-tl-[38%] border-[6px] border-white bg-mist shadow-[0_24px_50px_-28px_rgba(16,42,67,0.6)]">
           <Image
-            src="/images/vitap/main-gate.jpg"
-            alt="The main gate of VIT-AP University in Amaravati"
+            src="/images/vitap/sign-tower.jpg"
+            alt="The VIT-AP University entrance sign at the campus gate"
             fill
             sizes="(max-width: 1024px) 32vw, 13vw"
-            className="object-cover object-[50%_62%]"
+            className="object-cover object-[50%_45%]"
           />
         </figure>
 
