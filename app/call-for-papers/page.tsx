@@ -163,7 +163,7 @@ export default function CallForPapersPage() {
           </div>
         </section>
 
-        <section className="border-y border-line bg-mist/60 py-20 sm:py-24">
+        <section className="border-y border-line bg-wash py-20 sm:py-24">
           <div className="shell">
             <SectionHeading
               eyebrow="Research areas"
@@ -288,7 +288,7 @@ export default function CallForPapersPage() {
           </div>
         </section>
 
-        <section className="border-y border-line bg-mist/60 py-20 sm:py-24">
+        <section className="border-y border-line bg-wash py-20 sm:py-24">
           <div className="shell">
             <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
               <div>

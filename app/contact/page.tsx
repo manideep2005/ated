@@ -127,7 +127,7 @@ export default function ContactPage() {
           </div>
         </section>
 
-        <section className="border-y border-line bg-mist/60 py-16 sm:py-20">
+        <section className="border-y border-line bg-wash py-16 sm:py-20">
           <div className="shell">
             <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
               <div>

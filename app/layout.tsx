@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { Inter, Manrope } from "next/font/google";
+import { Dancing_Script, Inter, Manrope } from "next/font/google";
 import { DatelineBar } from "@/components/dateline-bar";
+import { SiteIntro } from "@/components/site-intro";
 import { ScrollProgress } from "@/components/ui/scroll-progress";
 import "./globals.css";
 
@@ -14,6 +15,13 @@ const manrope = Manrope({
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
+});
+
+/* Handwritten face used only by the opening signature. */
+const script = Dancing_Script({
+  subsets: ["latin"],
+  variable: "--font-hand",
   display: "swap",
 });
 
@@ -57,8 +65,12 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${manrope.variable} ${inter.variable}`}>
+    <html
+      lang="en"
+      className={`${manrope.variable} ${inter.variable} ${script.variable}`}
+    >
       <body className="bg-white text-body antialiased">
+        <SiteIntro />
         <ScrollProgress />
         <DatelineBar />
         <a

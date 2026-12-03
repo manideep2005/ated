@@ -10,7 +10,7 @@ export function ResearchTracks() {
   const [featured, ...rest] = tracks;
 
   return (
-    <section id="tracks" className="relative bg-mist/60 py-16 sm:py-20 lg:py-24">
+    <section id="tracks" className="relative bg-wash py-16 sm:py-20 lg:py-24">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 top-0 h-px bg-line"

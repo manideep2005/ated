@@ -10,11 +10,14 @@
   --color-ink: #102a43;
   --color-body: #526579;
   --color-muted: #7089a0;
+  --color-wash: #f3f8ff;
+  --color-wash-deep: #e7f0fd;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
     "Segoe UI", sans-serif;
   --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif,
     system-ui, sans-serif;
+  --font-script: var(--font-hand), "Segoe Script", "Bradley Hand", cursive;
 
   --tracking-tightest: -0.045em;
 }
@@ -64,6 +67,11 @@
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
+    }
+
+    /* The opening signature is decorative: never show it. */
+    .site-intro {
+      display: none;
     }
 
     *,
@@ -179,6 +187,107 @@
     50% {
       transform: translate3d(2rem, -1.5rem, 0) scale(1.1);
       opacity: 1;
+    }
+  }
+
+  /* Opening signature: the host wordmark is written, then the page appears. */
+  .site-intro {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(
+      115% 85% at 50% 0%,
+      #ffffff 0%,
+      #f6faff 46%,
+      #e8f1fd 100%
+    );
+    animation: ated-intro-out 0.55s cubic-bezier(0.4, 0, 0.2, 1) 1.9s forwards;
+  }
+
+  .site-intro__mark {
+    display: inline-flex;
+    font-family: var(--font-script);
+    font-weight: 700;
+    font-size: clamp(3.4rem, 10vw, 5rem);
+    line-height: 1;
+    letter-spacing: 0.01em;
+    color: var(--color-navy);
+  }
+
+  /* Each glyph is uncovered left to right, like a pen moving across paper. */
+  .site-intro__char {
+    display: inline-block;
+    animation: ated-write 0.46s cubic-bezier(0.48, 0.06, 0.4, 1) both;
+  }
+
+  .site-intro__rule {
+    display: block;
+    width: 7rem;
+    height: 1px;
+    background: var(--color-cyan);
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: ated-intro-draw 0.6s cubic-bezier(0.4, 0, 0.2, 1) 1.05s forwards;
+  }
+
+  .site-intro__track {
+    position: relative;
+    display: block;
+    width: 8.5rem;
+    height: 1px;
+    overflow: hidden;
+    background: rgba(16, 42, 67, 0.12);
+  }
+
+  .site-intro__track::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--color-navy);
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: ated-intro-draw 1.5s cubic-bezier(0.35, 0, 0.25, 1) 0.25s forwards;
+  }
+
+  .site-intro__fade {
+    opacity: 0;
+    animation: ated-intro-fade 0.5s ease-out both;
+  }
+
+  @keyframes ated-write {
+    from {
+      clip-path: inset(-30% 100% -30% -16%);
+    }
+    to {
+      clip-path: inset(-30% -14% -30% -16%);
+    }
+  }
+
+  @keyframes ated-intro-draw {
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes ated-intro-fade {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes ated-intro-out {
+    to {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
     }
   }
 }

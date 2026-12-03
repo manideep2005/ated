@@ -23,7 +23,7 @@ const conferenceLinks = [
 
 export function SiteFooter() {
   return (
-    <footer id="contact" className="border-t border-line bg-white">
+    <footer id="contact" className="border-t border-line bg-wash">
       <div className="shell">
         <div className="grid gap-12 py-16 lg:grid-cols-[1.45fr_0.75fr_0.85fr_1.05fr] lg:gap-10">
           <div>

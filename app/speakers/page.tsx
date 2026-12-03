@@ -91,7 +91,7 @@ export default function SpeakersPage() {
           </div>
         </section>
 
-        <section className="border-y border-line bg-mist/60 py-16 sm:py-20">
+        <section className="border-y border-line bg-wash py-16 sm:py-20">
           <div className="shell">
             <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
               <div>

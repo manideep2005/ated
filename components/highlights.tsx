@@ -13,7 +13,7 @@ export function Highlights() {
   return (
     <section
       aria-label="Conference at a glance"
-      className="border-y border-line bg-mist/70"
+      className="border-y border-line bg-wash"
     >
       <div className="shell">
         <div className="grid divide-y divide-line sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">

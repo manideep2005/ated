@@ -31,7 +31,7 @@ export function PageHero({
     <section
       className={cn(
         "relative border-b border-line",
-        tone === "mist" ? "bg-mist/60" : "bg-white",
+        tone === "mist" ? "bg-wash" : "bg-white",
       )}
     >
       <div className="shell">

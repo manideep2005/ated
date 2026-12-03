@@ -6,7 +6,7 @@ export function PartnersStrip() {
   return (
     <section
       aria-label="Partner institutions"
-      className="border-t border-line bg-white"
+      className="border-t border-line bg-wash"
     >
       <div className="shell">
         <div className="flex flex-col gap-7 py-10 lg:flex-row lg:items-center lg:gap-14">

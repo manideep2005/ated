@@ -128,7 +128,7 @@ export default function AtAGlancePage() {
           </div>
         </section>
 
-        <section className="border-y border-line bg-mist/60 py-14 sm:py-16 lg:py-20">
+        <section className="border-y border-line bg-wash py-14 sm:py-16 lg:py-20">
           <div className="shell">
             <SectionHeading
               eyebrow="Research tracks"

@@ -193,7 +193,7 @@ export default function RegistrationPage() {
           </div>
         </section>
 
-        <section className="border-y border-line bg-mist/60 py-20 sm:py-24">
+        <section className="border-y border-line bg-wash py-20 sm:py-24">
           <div className="shell">
             <SectionHeading
               eyebrow="Categories"
@@ -246,7 +246,7 @@ export default function RegistrationPage() {
           </div>
         </section>
 
-        <section className="border-y border-line bg-mist/60 py-20 sm:py-24">
+        <section className="border-y border-line bg-wash py-20 sm:py-24">
           <div className="shell">
             <div className="grid gap-12 lg:grid-cols-3 lg:gap-10">
               <div>

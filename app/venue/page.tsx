@@ -144,7 +144,7 @@ export default function VenuePage() {
           </div>
         </section>
 
-        <section className="border-y border-line bg-mist/60 py-20 sm:py-24">
+        <section className="border-y border-line bg-wash py-20 sm:py-24">
           <div className="shell">
             <SectionHeading
               eyebrow="Getting there"
@@ -281,7 +281,7 @@ export default function VenuePage() {
           </div>
         </section>
 
-        <section className="border-t border-line bg-mist/60 py-16">
+        <section className="border-t border-line bg-wash py-16">
           <div className="shell">
             <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
               <div>

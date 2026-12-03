@@ -45,7 +45,7 @@ export default async function SpeakerProfilePage({ params }: Params) {
     <>
       <SiteHeader />
       <main id="main">
-        <section className="border-b border-line bg-mist/60">
+        <section className="border-b border-line bg-wash">
           <div className="shell">
             <div className="pt-7">
               <Breadcrumbs
