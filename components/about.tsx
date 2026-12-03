@@ -113,7 +113,7 @@ export function About() {
 
           {/* Photography with architectural arch crop */}
           <Reveal delay={0.1} y={28} className="relative">
-            <div className="relative mx-auto max-w-[30rem] lg:max-w-none">
+            <div className="relative mx-auto max-w-[24rem] sm:max-w-[26rem] lg:mr-auto lg:ml-auto lg:max-w-[23rem] xl:max-w-[25rem]">
               <div
                 aria-hidden="true"
                 className="absolute -right-4 -top-4 h-[92%] w-[92%] border border-royal/25 sm:-right-6 sm:-top-6"
