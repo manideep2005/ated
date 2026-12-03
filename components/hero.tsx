@@ -66,38 +66,48 @@ function HeroCollage() {
           <div className="absolute inset-0 bg-gradient-to-b from-navy/12 via-transparent to-navy/12" />
         </figure>
 
-        {/* Campus at dusk — a tall capsule, angled off the grid */}
-        <div className="absolute bottom-[1%] left-0 w-[37%] -rotate-[5deg] rounded-full bg-white p-[8px] shadow-[0_28px_64px_-32px_rgba(16,42,67,0.65)]">
-          <div className="overflow-hidden rounded-full bg-mist">
-            <div className="relative aspect-[3/5.1] w-full">
+        {/* Campus at dusk — a tall arch, angled off the grid */}
+        <div className="absolute bottom-[1%] left-0 w-[34%] -rotate-[4deg] overflow-hidden rounded-t-[999px] rounded-b-[1.1rem] bg-white p-[8px] shadow-[0_28px_64px_-32px_rgba(16,42,67,0.65)]">
+          <div className="overflow-hidden rounded-t-[999px] rounded-b-[0.6rem] bg-mist">
+            <div className="relative aspect-[3/4.55] w-full">
               <Image
                 src="/images/vitap/ab1.jpg"
                 alt="VIT-AP University campus buildings under a sunset sky"
                 fill
-                sizes="(max-width: 1024px) 34vw, 16vw"
+                sizes="(max-width: 1024px) 32vw, 15vw"
                 className="object-cover"
               />
             </div>
           </div>
         </div>
 
-        {/* Entrance sign — a perfect circle with a white ring, set into the frame edge */}
-        <figure className="absolute bottom-0 right-[3%] w-[40%] rounded-full bg-white p-[8px] shadow-[0_26px_56px_-30px_rgba(16,42,67,0.65)]">
+        {/* Entrance sign — an upright ellipse, which follows the tower instead of cropping it */}
+        <figure className="absolute bottom-[2%] right-[1%] w-[42%] overflow-hidden rounded-full bg-white p-[8px] shadow-[0_26px_56px_-30px_rgba(16,42,67,0.65)]">
           <div className="overflow-hidden rounded-full bg-mist">
-            <div className="relative aspect-square w-full">
+            <div className="relative aspect-[3/4.1] w-full">
               <Image
                 src="/images/vitap/sign-tower.jpg"
                 alt="The VIT-AP University entrance sign at the campus gate"
                 fill
-                sizes="(max-width: 1024px) 34vw, 16vw"
-                className="object-cover object-[50%_38%]"
+                sizes="(max-width: 1024px) 36vw, 17vw"
+                className="object-cover object-[50%_42%]"
               />
             </div>
           </div>
         </figure>
 
+        {/* Thin dashed ring, an ornamental accent behind the lower frames */}
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 200 200"
+          fill="none"
+          className="pointer-events-none absolute bottom-[-6%] left-[32%] h-[26%] w-[26%] text-navy/20"
+        >
+          <circle cx="100" cy="100" r="96" stroke="currentColor" strokeWidth="1.2" strokeDasharray="1 9" />
+        </svg>
+
         {/* Floating fact chip */}
-        <div className="absolute bottom-[26%] right-[6%] flex items-center gap-2 border border-line bg-white/95 px-3 py-2 shadow-[0_18px_40px_-26px_rgba(16,42,67,0.55)] backdrop-blur-sm">
+        <div className="absolute bottom-[24%] right-[7%] flex items-center gap-2 border border-line bg-white/95 px-3 py-2 shadow-[0_18px_40px_-26px_rgba(16,42,67,0.55)] backdrop-blur-sm">
           <span className="size-1.5 rounded-full bg-cyan" />
           <span className="font-display text-[0.6rem] font-bold uppercase tracking-[0.16em] text-navy">
             Amaravati · India
