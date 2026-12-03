@@ -5,7 +5,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 
 export function Committees() {
   return (
-    <section id="committees" className="py-20 sm:py-24 lg:py-28">
+    <section id="committees" className="py-16 sm:py-20 lg:py-24">
       <div className="shell">
         <SectionHeading
           eyebrow="Committees"

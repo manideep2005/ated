@@ -44,7 +44,7 @@ export function SectionHeading({
         </span>
         <h2
           className={cn(
-            "mt-5 text-[clamp(2rem,4vw,3.25rem)] font-semibold leading-[1.06]",
+            "mt-4 text-[clamp(1.85rem,3.2vw,2.6rem)] font-semibold leading-[1.1]",
             tone === "dark" && "text-white",
           )}
         >
@@ -53,7 +53,7 @@ export function SectionHeading({
         {description ? (
           <p
             className={cn(
-              "mt-5 max-w-xl text-[1.0625rem] leading-[1.75] text-body",
+              "mt-4 max-w-2xl text-[1rem] leading-[1.75] text-body",
               align === "center" && "mx-auto",
               tone === "dark" && "text-white/65",
             )}

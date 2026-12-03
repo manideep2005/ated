@@ -69,6 +69,7 @@ export const site = {
 
 export const nav: NavEntry[] = [
   { label: "Home", href: "/" },
+  { label: "At a Glance", href: "/at-a-glance" },
   {
     label: "About",
     href: "/about",

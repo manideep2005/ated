@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Manrope } from "next/font/google";
+import { DatelineBar } from "@/components/dateline-bar";
 import { ScrollProgress } from "@/components/ui/scroll-progress";
 import "./globals.css";
 
@@ -62,6 +63,7 @@ export default function RootLayout({
           <style>{`[style*="opacity: 0"]{opacity:1!important;transform:none!important}`}</style>
         </noscript>
         <ScrollProgress />
+        <DatelineBar />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-6 focus:top-6 focus:z-[100] focus:bg-navy focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-white"

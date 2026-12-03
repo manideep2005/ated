@@ -23,7 +23,7 @@ const objectives = [
 
 export function About() {
   return (
-    <section id="about" className="relative overflow-hidden py-20 sm:py-24 lg:py-28">
+    <section id="about" className="relative overflow-hidden py-16 sm:py-20 lg:py-24">
       <div className="shell">
         <div className="grid gap-14 lg:grid-cols-[0.96fr_1.04fr] lg:items-center lg:gap-20">
           <div>
@@ -114,16 +114,7 @@ export function About() {
           {/* Photography with architectural arch crop */}
           <Reveal delay={0.1} y={28} className="relative">
             <div className="relative mx-auto max-w-[24rem] sm:max-w-[26rem] lg:mr-auto lg:ml-auto lg:max-w-[23rem] xl:max-w-[25rem]">
-              <div
-                aria-hidden="true"
-                className="absolute -right-4 -top-4 h-[92%] w-[92%] border border-royal/25 sm:-right-6 sm:-top-6"
-              />
-              <div
-                aria-hidden="true"
-                className="dot-grid absolute -bottom-7 -left-5 size-24 opacity-60"
-              />
-
-              <figure className="relative aspect-[4/4.6] w-full overflow-hidden rounded-t-[999px] rounded-b-[6px] bg-mist">
+              <figure className="relative aspect-[4/4.6] w-full overflow-hidden rounded-[4px] bg-mist">
                 <Image
                   src="/images/vitap/amphitheatre.jpg"
                   alt="Students and faculty gathered at the VIT-AP University amphitheatre"
@@ -146,11 +137,6 @@ export function About() {
                 </p>
               </div>
 
-              <div className="absolute -right-2 top-[18%] hidden bg-navy px-3 py-2 text-white sm:block">
-                <span className="font-display text-[0.6rem] font-bold uppercase tracking-[0.2em]">
-                  Host · VIT-AP
-                </span>
-              </div>
             </div>
           </Reveal>
         </div>

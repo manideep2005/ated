@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 
 export function Programme() {
   return (
-    <section id="programme" className="py-20 sm:py-24 lg:py-28">
+    <section id="programme" className="py-16 sm:py-20 lg:py-24">
       <div className="shell">
         <SectionHeading
           eyebrow="Programme preview"

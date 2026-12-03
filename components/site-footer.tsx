@@ -5,6 +5,7 @@ import { partners, secondaryNav, site } from "@/lib/content";
 
 const navigate = [
   { label: "Home", href: "/" },
+  { label: "At a Glance", href: "/at-a-glance" },
   { label: "About", href: "/about" },
   { label: "Call for Papers", href: "/call-for-papers" },
   { label: "Research Tracks", href: "/tracks" },

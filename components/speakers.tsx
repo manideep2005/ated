@@ -10,7 +10,7 @@ export function Speakers() {
   return (
     <section
       id="speakers"
-      className="relative overflow-hidden bg-mist/55 py-20 sm:py-24 lg:py-28"
+      className="relative overflow-hidden bg-mist/55 py-16 sm:py-20 lg:py-24"
     >
       <div
         aria-hidden="true"

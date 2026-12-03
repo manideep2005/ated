@@ -13,7 +13,7 @@ export function Publication() {
   return (
     <section
       id="publication"
-      className="relative border-y border-line bg-mist/60 py-20 sm:py-24 lg:py-28"
+      className="relative border-y border-line bg-mist/60 py-16 sm:py-20 lg:py-24"
     >
       <div className="shell">
         <SectionHeading

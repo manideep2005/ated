@@ -6,20 +6,11 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { ButtonLink } from "@/components/ui/button-link";
 import { cn } from "@/lib/utils";
 
-/** Each track gets its own intentional crop — no repeated rectangle grid. */
-const imageTreatment = [
-  "rounded-tl-[7rem] rounded-br-[1.5rem]",
-  "rounded-tr-[1.5rem] rounded-bl-[5rem]",
-  "rounded-t-[999px] rounded-b-[1.25rem]",
-  "rounded-t-[1.25rem] rounded-br-[6rem]",
-  "rounded-tr-[6rem] rounded-bl-[1.5rem]",
-];
-
 export function ResearchTracks() {
   const [featured, ...rest] = tracks;
 
   return (
-    <section id="tracks" className="relative bg-mist/60 py-20 sm:py-24 lg:py-28">
+    <section id="tracks" className="relative bg-mist/60 py-16 sm:py-20 lg:py-24">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 top-0 h-px bg-line"
@@ -78,7 +69,7 @@ export function ResearchTracks() {
             delay={0.04}
           >
             <article className="group grid h-full gap-7 border-t border-navy/15 pt-7 md:grid-cols-[0.95fr_1.05fr] md:items-start md:gap-9">
-              <div className="relative aspect-[4/3.2] overflow-hidden bg-white">
+              <div className="relative aspect-[4/3.2] overflow-hidden rounded-[4px] bg-white">
                 <Image
                   src={featured.image}
                   alt={featured.imageAlt}
@@ -131,12 +122,7 @@ export function ResearchTracks() {
               className={cn(index === 0 && "md:col-span-1")}
             >
               <article className="group flex h-full flex-col border-t border-navy/15 pt-7">
-                <div
-                  className={cn(
-                    "relative aspect-[4/3] overflow-hidden bg-white",
-                    imageTreatment[index + 1],
-                  )}
-                >
+                <div className="relative aspect-[4/3] overflow-hidden rounded-[4px] bg-white">
                   <Image
                     src={track.image}
                     alt={track.imageAlt}
