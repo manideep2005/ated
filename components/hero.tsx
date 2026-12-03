@@ -7,38 +7,38 @@ import { ButtonLink } from "@/components/ui/button-link";
 
 function HeroCollage() {
   return (
-    <div className="relative mx-auto w-full max-w-[33rem] lg:max-w-[36rem]">
+    <div className="relative mx-auto w-full max-w-[33rem] lg:max-w-[37rem]">
       {/* Soft backdrop wash + geometry */}
       <div
         aria-hidden="true"
-        className="absolute -inset-x-8 -top-12 bottom-0 -z-10 bg-[radial-gradient(ellipse_at_62%_28%,#e7f2f7_0%,transparent_64%)]"
+        className="absolute -inset-x-10 -top-14 bottom-0 -z-10 bg-[radial-gradient(ellipse_at_62%_26%,#e7f2f7_0%,transparent_64%)]"
       />
       <div
         aria-hidden="true"
-        className="dot-grid absolute -right-2 -top-4 h-20 w-20 opacity-45 sm:h-24 sm:w-24"
+        className="dot-grid absolute -right-3 -top-5 h-20 w-20 opacity-40 sm:h-24 sm:w-24"
       />
       <svg
         aria-hidden="true"
         viewBox="0 0 200 200"
-        className="absolute -left-10 bottom-[16%] hidden h-28 w-28 text-cyan/40 lg:block"
+        className="absolute -left-10 bottom-[20%] hidden h-28 w-28 text-cyan/40 lg:block"
         fill="none"
       >
         <circle cx="100" cy="100" r="88" stroke="currentColor" strokeWidth="1" strokeDasharray="2 7" />
         <circle cx="100" cy="100" r="58" stroke="currentColor" strokeWidth="1" opacity="0.5" />
       </svg>
 
-      <div className="relative aspect-[10/9.6] w-full">
+      <div className="relative aspect-[10/10.6] w-full">
         {/* Offset cyan echo of the organic mask */}
         <div
           aria-hidden="true"
-          className="absolute left-[9%] right-[1%] top-[3%] h-[68%] translate-x-3 translate-y-3 bg-cyan/25"
-          style={{ borderRadius: "58% 42% 38% 62% / 46% 58% 42% 54%" }}
+          className="absolute left-[9%] right-0 top-[2%] h-[72%] translate-x-4 translate-y-4 bg-cyan/25"
+          style={{ borderRadius: "52% 48% 42% 58% / 44% 40% 60% 56%" }}
         />
 
-        {/* Primary photograph — asymmetric organic mask */}
+        {/* Primary photograph — a wide organic mask across the top */}
         <figure
-          className="absolute left-[7%] right-0 top-0 h-[70%] overflow-hidden bg-mist shadow-[0_30px_70px_-42px_rgba(16,42,67,0.6)]"
-          style={{ borderRadius: "58% 42% 38% 62% / 46% 58% 42% 54%" }}
+          className="absolute left-[5%] right-0 top-0 h-[72%] overflow-hidden bg-mist shadow-[0_34px_80px_-46px_rgba(16,42,67,0.6)]"
+          style={{ borderRadius: "52% 48% 42% 58% / 44% 40% 60% 56%" }}
         >
           <Image
             src="/images/vitap/campus-aerial.jpg"
@@ -48,33 +48,38 @@ function HeroCollage() {
             sizes="(max-width: 1024px) 92vw, 42vw"
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-navy/20 via-transparent to-navy/10" />
+          <div className="absolute inset-0 bg-gradient-to-b from-navy/15 via-transparent to-navy/10" />
         </figure>
 
-        {/* Overlapping arched portrait crop */}
-        <div className="absolute bottom-[2%] left-0 w-[42%] overflow-hidden rounded-t-[999px] rounded-b-[10px] bg-white p-[7px] shadow-[0_26px_60px_-34px_rgba(16,42,67,0.65)]">
-          <div className="relative aspect-[3/4.2] w-full overflow-hidden rounded-t-[999px] rounded-b-[4px] bg-mist">
-            <Image
-              src="/images/vitap/ab1.jpg"
-              alt="VIT-AP University campus buildings under a sunset sky"
-              fill
-              sizes="(max-width: 1024px) 38vw, 17vw"
-              className="object-cover"
-            />
+        {/* Tall arch crop — campus at dusk */}
+        <div className="absolute bottom-0 left-0 w-[45%] overflow-hidden rounded-t-[999px] rounded-b-[14px] bg-white p-[8px] shadow-[0_28px_64px_-32px_rgba(16,42,67,0.65)]">
+          <div className="overflow-hidden rounded-t-[999px] rounded-b-[10px] bg-mist">
+            <div className="relative aspect-[3/4.15] w-full">
+              <Image
+                src="/images/vitap/ab1.jpg"
+                alt="VIT-AP University campus buildings under a sunset sky"
+                fill
+                sizes="(max-width: 1024px) 40vw, 18vw"
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
 
-        {/* Architectural cutout — one rounded corner, not a circle */}
-        <figure className="absolute bottom-0 right-[1%] aspect-[1/1.08] w-[33%] overflow-hidden rounded-tl-[38%] border-[6px] border-white bg-mist shadow-[0_24px_50px_-28px_rgba(16,42,67,0.6)]">
-          <Image
-            src="/images/vitap/sign-tower.jpg"
-            alt="The VIT-AP University entrance sign at the campus gate"
-            fill
-            sizes="(max-width: 1024px) 32vw, 13vw"
-            className="object-cover object-[50%_45%]"
-          />
+        {/* Soft-cornered card — the entrance sign, tipped slightly */}
+        <figure className="absolute bottom-[5%] right-[1%] w-[39%] rotate-[2deg] overflow-hidden rounded-[22px] bg-white p-[8px] shadow-[0_26px_56px_-30px_rgba(16,42,67,0.65)]">
+          <div className="overflow-hidden rounded-[16px] bg-mist">
+            <div className="relative aspect-[3/3.2] w-full">
+              <Image
+                src="/images/vitap/sign-tower.jpg"
+                alt="The VIT-AP University entrance sign at the campus gate"
+                fill
+                sizes="(max-width: 1024px) 34vw, 15vw"
+                className="object-cover object-[50%_45%]"
+              />
+            </div>
+          </div>
         </figure>
-
       </div>
     </div>
   );
@@ -87,6 +92,19 @@ export function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[42rem] bg-gradient-to-b from-mist/80 via-white to-white"
       />
+      {/* Faint campus photograph behind the whole hero */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10 opacity-[0.07] [mask-image:radial-gradient(ellipse_at_72%_28%,black_12%,transparent_68%)]"
+      >
+        <Image
+          src="/images/vitap/central-block.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+        />
+      </div>
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-40 top-24 -z-10 size-[34rem] rounded-full border border-line/60"
