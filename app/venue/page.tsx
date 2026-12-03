@@ -52,8 +52,8 @@ export default function VenuePage() {
           }
           description="ATED 2027 is hosted on the VIT-AP University campus at Inavolu, in the Amaravati capital region on the banks of the Krishna river."
           image={{
-            src: "/images/architecture.jpg",
-            alt: "University campus architecture in daylight",
+            src: "/images/vitap/central-block.jpg",
+            alt: "The VIT-AP University academic block at dusk",
           }}
           aside={
             <div className="flex flex-wrap items-center gap-4">
@@ -93,8 +93,8 @@ export default function VenuePage() {
                 <div className="grid gap-3 sm:grid-cols-2">
                   <figure className="relative aspect-[3/4] overflow-hidden rounded-t-[999px] rounded-b-[4px] bg-mist sm:col-span-1">
                     <Image
-                      src="/images/architecture.jpg"
-                      alt="University architecture at the host campus"
+                      src="/images/vitap/central-block.jpg"
+                      alt="VIT-AP University academic block at dusk"
                       fill
                       sizes="(max-width: 640px) 92vw, 22vw"
                       className="object-cover"
@@ -103,8 +103,8 @@ export default function VenuePage() {
                   <div className="flex flex-col gap-3 sm:col-span-1">
                     <figure className="relative aspect-square overflow-hidden rounded-tr-[3rem] bg-mist">
                       <Image
-                        src="/images/collaboration.jpg"
-                        alt="Delegates meeting on campus"
+                        src="/images/vitap/amphitheatre.jpg"
+                        alt="Students gathered at the VIT-AP University amphitheatre"
                         fill
                         sizes="(max-width: 640px) 92vw, 22vw"
                         className="object-cover"

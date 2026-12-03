@@ -60,8 +60,8 @@ export default function AboutPage() {
           }
           description="ATED is an international conference on artificial intelligence, technology, engineering and design. The 2027 edition is hosted by VIT-AP University in Amaravati, Andhra Pradesh."
           image={{
-            src: "/images/architecture.jpg",
-            alt: "Contemporary university architecture in daylight",
+            src: "/images/vitap/ab2.jpg",
+            alt: "A VIT-AP University academic building at dusk",
           }}
         />
 
@@ -108,8 +108,8 @@ export default function AboutPage() {
                   />
                   <figure className="relative aspect-[4/4.3] w-full overflow-hidden rounded-tl-[6rem] rounded-br-[2rem] bg-mist">
                     <Image
-                      src="/images/conference-hall.jpg"
-                      alt="Delegates at an academic conference in a university hall"
+                      src="/images/vitap/central-block.jpg"
+                      alt="The VIT-AP University academic block at dusk"
                       fill
                       sizes="(max-width: 1024px) 90vw, 40vw"
                       className="object-cover"

@@ -2,6 +2,7 @@ import Image from "next/image";
 import { ArrowDown } from "lucide-react";
 import { site } from "@/lib/content";
 import { Reveal } from "@/components/ui/reveal";
+import { Parallax } from "@/components/ui/parallax";
 import { ButtonLink } from "@/components/ui/button-link";
 
 function HeroCollage() {
@@ -40,8 +41,8 @@ function HeroCollage() {
           style={{ borderRadius: "58% 42% 38% 62% / 46% 58% 42% 54%" }}
         >
           <Image
-            src="/images/conference-hall.jpg"
-            alt="International conference delegates at an academic summit in a modern university hall"
+            src="/images/vitap/central-block.jpg"
+            alt="The VIT-AP University academic block at dusk, Amaravati"
             fill
             priority
             sizes="(max-width: 1024px) 92vw, 42vw"
@@ -54,8 +55,8 @@ function HeroCollage() {
         <div className="absolute bottom-[2%] left-0 w-[42%] overflow-hidden rounded-t-[999px] rounded-b-[10px] bg-white p-[7px] shadow-[0_26px_60px_-34px_rgba(16,42,67,0.65)]">
           <div className="relative aspect-[3/4.2] w-full overflow-hidden rounded-t-[999px] rounded-b-[4px] bg-mist">
             <Image
-              src="/images/research-lab.jpg"
-              alt="Researcher examining an AI-enabled robotic system in a university laboratory"
+              src="/images/vitap/ab1.jpg"
+              alt="VIT-AP University campus buildings under a sunset sky"
               fill
               sizes="(max-width: 1024px) 38vw, 17vw"
               className="object-cover"
@@ -66,8 +67,8 @@ function HeroCollage() {
         {/* Architectural cutout — one rounded corner, not a circle */}
         <figure className="absolute bottom-0 right-[1%] aspect-[1/1.08] w-[33%] overflow-hidden rounded-tl-[38%] border-[6px] border-white bg-mist shadow-[0_24px_50px_-28px_rgba(16,42,67,0.6)]">
           <Image
-            src="/images/architecture.jpg"
-            alt="Contemporary curved university architecture in daylight"
+            src="/images/vitap/ab2.jpg"
+            alt="A VIT-AP University academic building at dusk"
             fill
             sizes="(max-width: 1024px) 32vw, 13vw"
             className="object-cover"
@@ -89,6 +90,14 @@ export function Hero() {
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-40 top-24 -z-10 size-[34rem] rounded-full border border-line/60"
+      />
+      <div
+        aria-hidden="true"
+        className="ambient-orb pointer-events-none absolute -left-24 top-10 -z-10 size-[26rem] rounded-full bg-[radial-gradient(circle_at_center,rgba(69,184,209,0.22),transparent_68%)] blur-2xl"
+      />
+      <div
+        aria-hidden="true"
+        className="ambient-orb-slow pointer-events-none absolute right-[-6rem] top-40 -z-10 size-[30rem] rounded-full bg-[radial-gradient(circle_at_center,rgba(37,99,235,0.14),transparent_70%)] blur-2xl"
       />
 
       <div className="shell">
@@ -178,7 +187,9 @@ export function Hero() {
 
           {/* Art-directed photography */}
           <Reveal delay={0.18} y={30} className="relative">
-            <HeroCollage />
+            <Parallax distance={26} className="relative">
+              <HeroCollage />
+            </Parallax>
           </Reveal>
         </div>
       </div>

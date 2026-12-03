@@ -160,4 +160,25 @@
   .link-underline:focus-visible::after {
     transform: scaleX(1);
   }
+
+  /* Slow ambient light behind the hero — decorative only. */
+  .ambient-orb {
+    animation: ated-drift 22s ease-in-out infinite;
+  }
+
+  .ambient-orb-slow {
+    animation: ated-drift 30s ease-in-out infinite reverse;
+  }
+
+  @keyframes ated-drift {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0) scale(1);
+      opacity: 0.85;
+    }
+    50% {
+      transform: translate3d(2rem, -1.5rem, 0) scale(1.1);
+      opacity: 1;
+    }
+  }
 }

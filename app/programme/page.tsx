@@ -31,8 +31,8 @@ export default function ProgrammePage() {
           }
           description="Keynotes, parallel technical sessions across five tracks, workshops, a poster exhibition and the conference dinner. Filter by day or by track."
           image={{
-            src: "/images/conference-hall.jpg",
-            alt: "Conference hall prepared for a plenary session",
+            src: "/images/vitap/central-block.jpg",
+            alt: "The VIT-AP University academic block, where the programme takes place",
           }}
           aside={
             <a

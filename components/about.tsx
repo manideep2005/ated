@@ -125,8 +125,8 @@ export function About() {
 
               <figure className="relative aspect-[4/4.6] w-full overflow-hidden rounded-t-[999px] rounded-b-[6px] bg-mist">
                 <Image
-                  src="/images/collaboration.jpg"
-                  alt="International academics discussing research together in a university library"
+                  src="/images/vitap/amphitheatre.jpg"
+                  alt="Students and faculty gathered at the VIT-AP University amphitheatre"
                   fill
                   sizes="(max-width: 1024px) 90vw, 46vw"
                   className="object-cover"

@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ChevronDown, Menu, X } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -125,8 +126,14 @@ export function SiteHeader() {
               className="ml-1.5 hidden items-center gap-2 border-l border-line pl-3 lg:flex"
               title="Host institution"
             >
-              <span className="flex size-8 items-center justify-center border border-line bg-mist font-display text-[0.5rem] font-bold tracking-[0.06em] text-navy/65">
-                VIT-AP
+              <span className="flex h-9 w-[5.2rem] items-center justify-center border border-line bg-white px-1.5">
+                <Image
+                  src="/images/partners/vit-ap-logo.png"
+                  alt="VIT-AP University"
+                  width={1600}
+                  height={495}
+                  className="h-5 w-auto object-contain"
+                />
               </span>
               <span className="hidden max-w-[7rem] text-[0.55rem] font-medium leading-[1.35] text-muted 2xl:block">
                 VIT-AP University, India

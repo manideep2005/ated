@@ -33,8 +33,8 @@ export default function SpeakersPage() {
           }
           description="Distinguished researchers, university leaders and industry practitioners presenting at ATED. Names, designations, institutions and portraits are published by the conference."
           image={{
-            src: "/images/collaboration.jpg",
-            alt: "Academics in conversation at an international conference",
+            src: "/images/vitap/amphitheatre.jpg",
+            alt: "Students and faculty gathered at the VIT-AP University amphitheatre",
           }}
           aside={
             <dl className="grid max-w-md grid-cols-3 gap-4 border-t border-line pt-5">

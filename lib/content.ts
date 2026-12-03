@@ -349,20 +349,20 @@ export type Speaker = {
  */
 export const speakers: Speaker[] = [
   {
-    slug: "m-b-srinivas",
-    name: "Prof. M.B. Srinivas",
-    role: "Professor, Electronics & Communication Engineering; Vice Chancellor",
-    affiliation: "Aditya University",
-    country: "India",
-    image: "/images/speakers/m-b-srinivas.jpg",
-  },
-  {
     slug: "p-arulmozhivarman",
     name: "Prof. Dr. P. Arulmozhivarman",
     role: "Vice Chancellor",
     affiliation: "VIT-AP University",
     country: "India",
     image: "/images/speakers/p-arulmozhivarman.jpg",
+  },
+  {
+    slug: "m-b-srinivas",
+    name: "Prof. M.B. Srinivas",
+    role: "Professor, Electronics & Communication Engineering; Vice Chancellor",
+    affiliation: "Aditya University",
+    country: "India",
+    image: "/images/speakers/m-b-srinivas.jpg",
   },
   {
     slug: "frederick-lawrence-coolidge",
@@ -563,8 +563,8 @@ export const speakerCountries = Array.from(
 ).sort();
 
 const featuredSlugs = [
-  "m-b-srinivas",
   "p-arulmozhivarman",
+  "m-b-srinivas",
   "frederick-lawrence-coolidge",
   "daniel-koh-kian-wei",
   "sili-dario",
