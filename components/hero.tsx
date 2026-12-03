@@ -67,11 +67,11 @@ function HeroCollage() {
         {/* Architectural cutout — one rounded corner, not a circle */}
         <figure className="absolute bottom-0 right-[1%] aspect-[1/1.08] w-[33%] overflow-hidden rounded-tl-[38%] border-[6px] border-white bg-mist shadow-[0_24px_50px_-28px_rgba(16,42,67,0.6)]">
           <Image
-            src="/images/vitap/ab2.jpg"
-            alt="A VIT-AP University academic building at dusk"
+            src="/images/vitap/main-gate.jpg"
+            alt="The main gate of VIT-AP University in Amaravati"
             fill
             sizes="(max-width: 1024px) 32vw, 13vw"
-            className="object-cover"
+            className="object-cover object-[50%_62%]"
           />
         </figure>
 

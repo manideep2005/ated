@@ -103,8 +103,8 @@ export default function VenuePage() {
                   <div className="flex flex-col gap-3 sm:col-span-1">
                     <figure className="relative aspect-square overflow-hidden rounded-tr-[3rem] bg-mist">
                       <Image
-                        src="/images/vitap/amphitheatre.jpg"
-                        alt="Students gathered at the VIT-AP University amphitheatre"
+                        src="/images/vitap/main-gate.jpg"
+                        alt="The main entrance of the VIT-AP University campus"
                         fill
                         sizes="(max-width: 640px) 92vw, 22vw"
                         className="object-cover"
